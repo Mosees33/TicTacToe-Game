@@ -12,4 +12,4 @@ A clean, command-line implementation of the classic $3 \times 3$ Tic-Tac-Toe gam
 
 1. **Clone the repository:**
    ```bash
-   git clone <your-repo-link-here>
+   https://github.com/Mosees33/TicTacToe-Game.git
